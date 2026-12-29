@@ -1,4 +1,4 @@
-```html
+
 <h1 align="left">Hey there! 👋 I'm Mrunali Sawant</h1>
 
 ###
